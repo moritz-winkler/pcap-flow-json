@@ -1,0 +1,5 @@
+bin/
+*.test
+.idea/
+.env.local
+*.log
