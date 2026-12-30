@@ -1,0 +1,1 @@
+Reads packet capture source paths from environment variables and prints flow byte summaries as compact JSON. Supports -q to silence status logs on stderr.
